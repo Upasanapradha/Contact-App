@@ -1,0 +1,15 @@
+
+spring:
+  application:
+    name: 14-Contact-App
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: sa
+app:
+  messages:
+    contactSaveSucc: Contact Saved
+    contactSaveFail: Failed to save Contact
+    contactDelSucc: Contact Deleted
+    contactDelFail: Failed to delete Contact
